@@ -1,0 +1,5 @@
+{
+  "name": "Pak Stationery POS",
+  "description": "A professional and realistic Point of Sale (POS) system designed for a Pakistani stationery store. It includes product management, a dynamic cart, bill printing, and transaction history, all with a user-friendly interface.",
+  "requestFramePermissions": []
+}
